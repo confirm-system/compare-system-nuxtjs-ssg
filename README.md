@@ -2,6 +2,11 @@
 
 Nuxt.jsを使用したフロントエンドアプリケーションです。
 
+## 📋 開発ルール
+
+- [ブランチルール](./docs/BRANCH_RULES.md)
+- [コミットメッセージルール](./docs/COMMIT_RULES.md)
+
 ## セットアップ
 
 ```bash
